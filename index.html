@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhoomika Narkhede | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fcfbff;
+    color: #302b3d;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 12px #ded7ed55;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #8064b5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514663;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #9875d1;
+}
+
+section {
+    padding: 75px 10%;
+    scroll-margin-top: 70px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(135deg, #f5f0ff, #ffffff);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    color: #7555a7;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h3 {
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 15px 0 25px;
+    color: #665e70;
+}
+
+.btn {
+    display: inline-block;
+    background: #8d70bd;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #6d509b;
+    transform: translateY(-3px);
+}
+
+.outline {
+    background: white;
+    color: #8064b5;
+    border: 1px solid #8064b5;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #7555a7;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #e9e1f5;
+    box-shadow: 0 5px 20px #8d70bd12;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #8d70bd25;
+}
+
+.card h3 {
+    color: #8064b5;
+    margin-bottom: 10px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.skill {
+    background: #eee7fa;
+    color: #70539d;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-weight: 500;
+}
+
+.project-link {
+    display: inline-block;
+    color: #8064b5;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.contact {
+    text-align: center;
+    background: #f5f0ff;
+}
+
+.contact a {
+    color: #7555a7;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    color: #777;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Bhoomika.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <h3>Hello, I'm</h3>
+    <h1>Bhoomika Narkhede</h1>
+    <h3>Computer Science Student & Aspiring Developer</h3>
+    <p>
+        I am a BSc Computer Science student passionate about
+        technology, problem-solving and building practical
+        projects. I enjoy learning new skills and turning
+        ideas into useful applications.
+    </p>
+    <div>
+        <a href="#projects" class="btn">Explore My Work</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            I am currently pursuing a Bachelor of Science in
+            Computer Science. I have an interest in programming,
+            databases and application development.
+            Through academic learning and hands-on projects,
+            I am continuously improving my technical and
+            problem-solving skills.
+        </p>
+        <div class="cards">
+            <div class="card">
+                <h3>Education</h3>
+                <p>BSc Computer Science</p>
+                <p>Undergraduate Student</p>
+            </div>
+            <div class="card">
+                <h3>Interests</h3>
+                <p>Web Development</p>
+                <p>Database Management</p>
+                <p>Problem Solving</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills">
+        <span class="skill">C Programming</span>
+        <span class="skill">Python</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">SQL</span>
+        <span class="skill">React</span>
+        <span class="skill">Node.js</span>
+        <span class="skill">MongoDB</span>
+        <span class="skill">Git & GitHub</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>ApplyTrack</h3>
+            <p>
+                A MERN stack job application tracker that allows
+                users to add, edit, delete, search and filter
+                job applications with dashboard statistics.
+            </p>
+            <a class="project-link"
+               href="https://github.com/bhoomika-narkhede/ApplyTrack"
+               target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>AI Resume Analyzer</h3>
+            <p>
+                A project exploring AI-based resume analysis
+                and providing insights to help improve resumes.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>CareRoutine</h3>
+            <p>
+                A project developed using Python and FastAPI
+                with a PostgreSQL database.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="certifications">
+    <h2 class="section-title">Certifications & Achievements</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>TCS iON Career Edge</h3>
+            <p>Young Professional and Emerging Technologies</p>
+        </div>
+        <div class="card">
+            <h3>Research Paper</h3>
+            <p>
+                Student conference research paper on
+                AI/ML for Personalized Education.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Let's Connect!</h2>
+    <p>Thank you for visiting my portfolio.</p>
+    <p>
+        GitHub:
+        <a href="https://github.com/bhoomika-narkhede"
+           target="_blank">Visit My GitHub</a>
+    </p>
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/bhoomika-narkhede-124b42384/"
+           target="_blank">Connect With Me</a>
+    </p>
+    <p style="margin-top:15px">
+        Email: Add your email address here
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Bhoomika Narkhede | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
